@@ -188,7 +188,7 @@ public class JanelaRealms : Form
         titulo.Text = "Atualizador do Realms"; titulo.Font = new Font("Segoe UI Semibold", 16F); titulo.SetBounds(20, 16, 460, 36);
         pasta.SetBounds(22, 54, 456, 40); pasta.ForeColor = Color.DimGray; pasta.AutoEllipsis = true;
         passos.SetBounds(22, 102, 456, 66);
-        passos.Text = "1. Deixe esta janela aberta e baixe o mundo do Realms.\n2. Espere aparecer \"Pronto!\" aqui.\n3. Envie o mundo de volta. Ningu\u00e9m deve jogar at\u00e9 l\u00e1.";
+        passos.Text = "1. Com esta janela aberta, baixe o mundo do Realms.\n2. Espere aparecer \"Pronto!\" aqui.\n3. S\u00f3 ent\u00e3o envie o mundo de volta. Ningu\u00e9m joga at\u00e9 l\u00e1.";
         estado.SetBounds(22, 178, 456, 28); estado.Font = new Font("Segoe UI Semibold", 12F);
         mundo.SetBounds(22, 208, 456, 62); mundo.AutoEllipsis = true;
         texturas.SetBounds(22, 274, 456, 24); texturas.ForeColor = Color.DimGray;
@@ -273,8 +273,12 @@ public class JanelaRealms : Form
             texturasVelhas = !Mundos.TexturasEmDia(p);
             bool velho = recente != null && Mundos.Atualizar(p, recente, true) > 0;
             recomecar = false;
-            Botao(velho);
-            if (velho) Dizer("Esperando voc\u00ea baixar o mundo...", "J\u00e1 baixou agora h\u00e1 pouco? Use o bot\u00e3o verde: " + Nome(recente), Azul);
+            // Programa aberto depois do download: trata como mundo novo e instala sozinho
+            bool agora = velho && DateTime.UtcNow - Directory.GetCreationTimeUtc(recente) < TimeSpan.FromMinutes(30);
+            if (agora) conhecidos.Remove(Mundos.Chave(recente));
+            Botao(velho && !agora);
+            if (agora) Dizer("Preparando o mundo que voc\u00ea baixou...", "N\u00e3o envie ainda. " + Nome(recente), Color.Black);
+            else if (velho) Dizer("Esperando voc\u00ea baixar o mundo...", "O \u00faltimo que est\u00e1 no PC \u00e9 antigo: " + Nome(recente), Azul);
             else Dizer("Esperando voc\u00ea baixar o mundo...", recente == null ? "" : "O mais recente j\u00e1 est\u00e1 com a vers\u00e3o nova: " + Nome(recente), Azul);
         }
 
@@ -296,7 +300,7 @@ public class JanelaRealms : Form
             int parado = novos.TryGetValue(c, out v) && v.Key == a ? v.Value + 1 : 0;
             novos[c] = new KeyValuePair<string, int>(a, parado);
             bool nosso = Mundos.Packs(m).Count > 0;
-            if (nosso) Dizer("Mundo novo chegando...", Nome(m), Color.Black);
+            if (nosso) Dizer("Mundo novo chegando...", "N\u00e3o envie ainda. " + Nome(m), Color.Black);
             if (parado < 3 || !File.Exists(Path.Combine(m, "level.dat"))) continue;
             // Um mundo sem os nossos datapacks nao e o do Realms: deixa quieto
             if (nosso)

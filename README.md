@@ -73,11 +73,11 @@ Com os datapacks já no mundo, o [**AtualizarRealms.exe**](https://github.com/mr
 
 1. Abra o programa e deixe a janela aberta.
 2. No Minecraft, baixe o mundo do Realms. Não precisa fechar o jogo, só não abra o mundo.
-3. Quando aparecer **Pronto!**, envie o mundo de volta.
+3. Espere aparecer **Pronto!** e só então envie o mundo que ele mostrar. Se enviar antes, o Realms continua com a versão antiga.
 
 ![Janela do atualizador com a mensagem "Pronto! Pode enviar ao Realms" e o nome do mundo](imagens/atualizador.png)
 
-Ele troca só os datapacks deste projeto que o mundo já tem e guarda os anteriores em `.minecraft/atualizador-realms-copias`. Suas texturas são trocadas quando você fechar o jogo. Os outros jogadores atualizam as deles com o `InstalarMinimapa.exe`.
+Se você baixou o mundo há menos de 30 minutos e esqueceu de abrir o programa, abra agora: ele instala do mesmo jeito. Ele troca só os datapacks deste projeto que o mundo já tem e guarda os anteriores em `.minecraft/atualizador-realms-copias`. Suas texturas são trocadas quando você fechar o jogo. Os outros jogadores atualizam as deles com o `InstalarMinimapa.exe`.
 
 O envio **substitui** o mundo online: ninguém deve jogar no Realms entre o download e o envio, senão esse progresso se perde.
 
