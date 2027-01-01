@@ -11,6 +11,9 @@ data modify storage mapa:t e.s set value "n"
 execute if score @s mm.gs matches 1 run data modify storage mapa:t e.s set value "d"
 # \ue95f... = largura total: mantem os icones alinhados com o terreno
 data modify storage mapa:t p set value [{text:"",font:"mapa:base",color:"white",shadow_color:0}]
+# Bichos por baixo de tudo. No zoom mais afastado ficariam todos amontoados no jogador
+execute if score @s mm.gl matches 0 run function mapa:grande/bichos {d:215}
+execute if score @s mm.gl matches 1 run function mapa:grande/bichos {d:400}
 scoreboard players operation #dim mm.v = @s mm.dim
 data modify storage mapa:t ml set from storage mapa:marcas l
 execute if data storage mapa:t ml[0] run function mapa:grande/marcas

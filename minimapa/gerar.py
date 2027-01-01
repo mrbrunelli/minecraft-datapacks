@@ -556,6 +556,60 @@ for l in fixas.read_text('utf8').splitlines():
             f.append([x.replace('\ue420', CB[i]).replace('\ue480', '\ue481' if h else '\ue480') for x in f[0]])
         l = 'data modify storage mapa:c f set value ' + txt(f)
     tab.append(l)
+
+# ---------------------------------------------------------------- bichos no mapa grande
+# As mesmas carinhas do minimapa (moldura + rosto), ja montadas em 10x10 e desenhadas na metade do tamanho
+def glifos(fonte):
+    g = {}
+    for p in json.loads((F / f'{fonte}.json').read_text('utf8'))['providers']:
+        if p['type'] != 'bitmap':
+            continue
+        ns, arq = p['file'].split(':')
+        im = Image.open(TX / arq.split('/')[-1]).convert('RGBA') if ns == 'mapa' else img(arq[:-4]).convert('RGBA')
+        w, h = im.width // len(p['chars'][0]), im.height // len(p['chars'])
+        for y, l in enumerate(p['chars']):
+            for x, ch in enumerate(l):
+                if ch != NUL and ch not in g:
+                    c = im.crop((x * w, y * h, x * w + w, y * h + h))
+                    e = p['height'] / h
+                    larg = max([i + 1 for i in range(w) if c.crop((i, 0, i + 1, h)).getextrema()[3][1]] or [0])
+                    c = c.resize((max(1, round(w * e)), p['height']), Image.NEAREST)
+                    g[ch] = (c, p['ascent'], int(0.5 + larg * e) + 1)
+    return g
+ESPACOS = json.loads((F / 'espaco.json').read_text('utf8'))['providers'][0]['advances']
+def montar(t, g):
+    x, partes = 0, []
+    for ch in t:
+        if ch in g:
+            partes.append((x, -g[ch][1], g[ch][0])); x += g[ch][2]
+        else:
+            x += ESPACOS[ch]
+    todos = Image.new('RGBA', (400, 400))
+    for px, py, im in partes:
+        todos.alpha_composite(im, (px + 100, py + 100))
+    r = todos.crop(todos.getbbox())
+    assert r.width <= 10 and r.height <= 10, r.size
+    q = Image.new('RGBA', (10, 10)); q.paste(r, ((10 - r.width) // 2, (10 - r.height) // 2))
+    for x in (0, 9):  # garante a mesma largura para todos
+        if q.getpixel((x, 0))[3] == 0:
+            q.putpixel((x, 0), (0, 0, 0, 1))
+    return q
+tb = {m[1]: json.loads(m[2]) for m in (re.match(r'data modify storage mapa:c (f|h|m) set value (.*)', l) for l in tab) if m}
+g = glifos('o16')
+rostos = [montar(x[16], g) for x in tb['f']] + [montar(tb['m'][16], g), montar(tb['h'][16], g)]
+MANSO = len(rostos) - 2
+CR = ''.join(chr(0xEF00 + i) for i in range(len(rostos)))
+for h in (5, 32, 64, 112):
+    im = Image.new('RGBA', (10 * len(rostos), 2 * h))
+    for i, x in enumerate(rostos):
+        im.paste(x, (10 * i, 0))
+    im.save(TX / f'rosto{h}.png', optimize=True)
+for i in range(LI):
+    for s, a in (('n', 61 - 2 * i), ('d', 108 - 4 * i)):
+        h = next(h for h in (5, 32, 64, 112) if h >= a)
+        d = json.loads((F / f'i{s}{i}.json').read_text('utf8'))
+        d['providers'].append({'type': 'bitmap', 'file': f'mapa:font/rosto{h}.png', 'height': h, 'ascent': a, 'chars': [CR]})
+        dump(F / f'i{s}{i}.json', d)
 def tabela(n, v):
     tab.append(f'data modify storage mapa:c {n} set value ' + json.dumps(v, ensure_ascii=False, separators=(',', ':')))
 # icones 9x9 no minimapa, centrados na celula de 3 pixels
@@ -563,6 +617,10 @@ tabela('i', [[sp(3 * c - 3) + CI[k] + sp(-(3 * c - 3) - 10) for c in range(N)] f
 tabela('ic', list(CI))
 tabela('an', [sp(c - 4) for c in range(GC)]); tabela('bn', [sp(-(c - 4) - 10) for c in range(GC)])
 tabela('ad', [sp(2 * c - 3) for c in range(GC)]); tabela('bd', [sp(-(2 * c - 3) - 10) for c in range(GC)])
+# bichos no mapa grande: 5 de largura, centrados na coluna
+tabela('ro', list(CR))
+tabela('rn', [sp(c - 2) for c in range(GC)]); tabela('sn', [sp(-(c - 2) - 6) for c in range(GC)])
+tabela('rd', [sp(2 * c - 1) for c in range(GC)]); tabela('sd', [sp(-(2 * c - 1) - 6) for c in range(GC)])
 # bussola: 4/3 de pixel por grau, de -66 a 66
 tabela('u', [[sp(round((g - 66) * 4 / 3) - 4), sp(-(round((g - 66) * 4 / 3) - 4) - 10)] for g in range(133)])
 tabela('es', [{'x': x, 'z': z} for x, z in anel])

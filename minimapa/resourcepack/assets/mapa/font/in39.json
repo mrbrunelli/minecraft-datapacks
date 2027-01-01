@@ -1,1 +1,1 @@
-{"providers":[{"type":"reference","id":"mapa:espaco"},{"type":"bitmap","file":"mapa:font/ic9.png","height":9,"ascent":-15,"chars":[""]}]}
+{"providers":[{"type":"reference","id":"mapa:espaco"},{"type":"bitmap","file":"mapa:font/ic9.png","height":9,"ascent":-15,"chars":[""]},{"type":"bitmap","file":"mapa:font/rosto5.png","height":5,"ascent":-17,"chars":[""]}]}

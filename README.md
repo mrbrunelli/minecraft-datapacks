@@ -12,9 +12,9 @@ O objetivo do projeto é ter esses recursos em um **Minecraft Realms**, que não
 
 ## Como está ficando
 
-**Mapa grande**, com relevo, biomas, profundidade da água e marcações:
+**Mapa grande**, com relevo, biomas, profundidade da água, bichos e marcações:
 
-![Mapa grande mostrando floresta, praia e mar, com marcações e a posição do jogador](imagens/mapa-grande.png)
+![Mapa grande mostrando floresta, praia e mar, com rostos de bichos, marcações e a posição do jogador](imagens/mapa-grande.png)
 
 **Minimapa** em dois níveis de zoom. Borda verde é bicho pacífico; vermelha, hostil:
 
@@ -71,7 +71,7 @@ O envio **substitui** o mundo online: ninguém deve jogar no Realms entre o down
 
 ## Usando o minimapa
 
-Aperte **G** para abrir o menu: mapa grande, zoom, marcações, bússola e posição na tela. Agachar fecha o mapa grande.
+Aperte **G** para abrir o menu: mapa grande, zoom, marcações, bússola e posição na tela. Agachar fecha o mapa grande. Os bichos por perto aparecem nele, menos no zoom mais afastado, em que ficariam amontoados.
 
 ### Quando alguém morre
 
