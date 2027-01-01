@@ -456,6 +456,15 @@ for i in range(16):
     for x in (0, 8):
         im.putpixel((x, 0), (0, 0, 0, 1))
     icones.append(im)
+# 27 = lapide. Fica depois das setas para nao mudar o codigo dos outros icones
+icones.append(icone('''
+..11111..
+.1111111.
+.111.111.
+.11...11.
+.111.111.
+.111.111.
+.1111111.'''))
 NI = len(icones)
 CI = ''.join(chr(0xEE80 + i) for i in range(NI))
 def folha_ic(nome, h):

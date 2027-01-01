@@ -7,7 +7,7 @@
     {
       "type": "minecraft:plain_message",
       "contents": {
-        "text": "Marca onde você está. Com um ping seu ativo, marca o lugar do ping.",
+        "text": "Marca onde você está. Com um ping seu ativo, marca o lugar do ping. Mortes são marcadas sozinhas com uma lápide, que some quando o dono volta lá.",
         "color": "gray"
       },
       "width": 300
@@ -84,6 +84,14 @@
       "action": {
         "type": "minecraft:run_command",
         "command": "trigger mapa set 1030"
+      }
+    },
+    {
+      "label": "Apagar minhas mortes",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger mapa set 1031"
       }
     }
   ],

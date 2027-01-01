@@ -30,6 +30,8 @@ scoreboard objectives add mm.tz dummy
 scoreboard objectives add mm.td dummy
 scoreboard objectives add mm.ma dummy
 scoreboard objectives add mm.ver dummy
+scoreboard objectives add mm.pid dummy
+scoreboard objectives add mm.morte deathCount
 scoreboard objectives add mapa trigger
 scoreboard objectives add mm.saiu minecraft.custom:minecraft.leave_game
 scoreboard players set #2 mm.v 2

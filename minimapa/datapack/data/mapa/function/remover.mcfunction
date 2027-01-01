@@ -103,5 +103,8 @@ scoreboard objectives remove mm.tx
 scoreboard objectives remove mm.tz
 scoreboard objectives remove mm.td
 scoreboard objectives remove mm.ma
+scoreboard objectives remove mm.ver
+scoreboard objectives remove mm.pid
+scoreboard objectives remove mm.morte
 scoreboard objectives remove mm.saiu
 scoreboard objectives remove mapa

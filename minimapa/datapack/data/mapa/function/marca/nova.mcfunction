@@ -1,5 +1,7 @@
 # Marca onde o jogador esta ou, se ele tiver um ping ativo, no ping
 execute store result score #n mm.v run data get storage mapa:marcas l
+execute store result score #k mm.v if data storage mapa:marcas l[{t:24}]
+scoreboard players operation #n mm.v -= #k mm.v
 execute if score #n mm.v matches 40.. run return run tellraw @s {text:"Ja existem 40 marcacoes. Apague alguma antes.",color:"red"}
 function mapa:dimensao
 tag @s add mm.autor

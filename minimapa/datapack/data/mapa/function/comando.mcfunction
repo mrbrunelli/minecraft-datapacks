@@ -19,6 +19,7 @@ execute if score #c mm.v matches 1013 run return run function mapa:grande/zoom
 execute if score #c mm.v matches 1014 run return run function mapa:grande/tamanho
 execute if score #c mm.v matches 1021..1028 run return run function mapa:marca/nova
 execute if score #c mm.v matches 1030 run return run function mapa:marca/apagar
+execute if score #c mm.v matches 1031 run return run function mapa:morte/apagar_minhas
 execute if score #c mm.v matches 1003.. run return 0
 execute unless score @s mm.esq matches 2..1000 run tag @s add mm.novo
 execute if entity @s[tag=mm.novo] run scoreboard players set @s mm.esq 473

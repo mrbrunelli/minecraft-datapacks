@@ -58,6 +58,15 @@ O envio **substitui** o mundo online: ninguém deve jogar no Realms entre o down
 
 Aperte **G** para abrir o menu: mapa grande, zoom, marcações, bússola e posição na tela. Agachar fecha o mapa grande.
 
+### Quando alguém morre
+
+O lugar é marcado sozinho com uma lápide na cor da pessoa, para todos: no minimapa, no mapa grande, na bússola e com uma placa no local. As coordenadas também aparecem no chat.
+
+- A marca some quando a própria pessoa chega a 4 blocos de onde morreu.
+- Ficam guardadas as 3 últimas mortes de cada um.
+- Para tirar antes, use **Marcações... > Apagar minhas mortes**.
+- A marca só aparece na dimensão da morte (mundo normal, Nether ou End).
+
 Se o mapa aparecer fora do lugar, abra **Posição e tamanho...** no menu e escolha a opção igual à sua escala de interface.
 
 ## Para quem vai mexer no código
