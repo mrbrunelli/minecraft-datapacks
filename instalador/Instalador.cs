@@ -13,9 +13,11 @@ using System.Text;
 using System.Text.RegularExpressions;
 using System.Windows.Forms;
 
+#if !REALMS
 [assembly: AssemblyTitle("Instalador do minimapa")]
 [assembly: AssemblyProduct("minecraft-datapacks")]
 [assembly: AssemblyVersion("1.0.0.0")]
+#endif
 
 public class Aviso : Exception { public Aviso(string m) : base(m) { } }
 

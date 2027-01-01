@@ -67,6 +67,18 @@ Para tirar o minimapa, rode antes `/function mapa:remover`.
 2. Abra o mundo no modo um jogador para conferir e saia.
 3. Envie o mundo de volta para o Realms.
 
+#### Atualizar depois (Windows)
+
+Com os datapacks já no mundo, o [**AtualizarRealms.exe**](https://github.com/mrbrunelli/minecraft-datapacks/raw/main/dist/AtualizarRealms.exe) faz a troca sozinho:
+
+1. Abra o programa e deixe a janela aberta.
+2. No Minecraft, baixe o mundo do Realms. Não precisa fechar o jogo, só não abra o mundo.
+3. Quando aparecer **Pronto!**, envie o mundo de volta.
+
+![Janela do atualizador com a mensagem "Pronto! Pode enviar ao Realms" e o nome do mundo](imagens/atualizador.png)
+
+Ele troca só os datapacks deste projeto que o mundo já tem e guarda os anteriores em `.minecraft/atualizador-realms-copias`. Suas texturas são trocadas quando você fechar o jogo. Os outros jogadores atualizam as deles com o `InstalarMinimapa.exe`.
+
 O envio **substitui** o mundo online: ninguém deve jogar no Realms entre o download e o envio, senão esse progresso se perde.
 
 ## Usando o minimapa
@@ -88,6 +100,6 @@ Se o mapa aparecer fora do lugar, abra **Posição e tamanho...** no menu e esco
 
 - `minimapa/gerar.py` gera cores, fontes, texturas e parte das funções. Precisa de Python com Pillow e do Minecraft 26.4.1 instalado. Não edite à mão o que ele gera.
 - `empacotar.py` monta os zips em `dist/`.
-- `instalador/compilar.ps1` gera o `InstalarMinimapa.exe` com o compilador que já vem no Windows.
+- `instalador/compilar.ps1` gera o `InstalarMinimapa.exe` e o `AtualizarRealms.exe` com o compilador que já vem no Windows.
 
 Projeto de fãs, sem ligação com a Mojang ou a Microsoft.
