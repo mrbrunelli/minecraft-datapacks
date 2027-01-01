@@ -1,0 +1,17 @@
+execute positioned ~ ~1 ~ if block ~ ~ ~ minecraft:warped_stem run function arvore:quebrar/warped_stem
+execute positioned ~ ~1 ~-1 if block ~ ~ ~ minecraft:warped_stem run function arvore:quebrar/warped_stem
+execute positioned ~ ~1 ~1 if block ~ ~ ~ minecraft:warped_stem run function arvore:quebrar/warped_stem
+execute positioned ~-1 ~1 ~ if block ~ ~ ~ minecraft:warped_stem run function arvore:quebrar/warped_stem
+execute positioned ~-1 ~1 ~-1 if block ~ ~ ~ minecraft:warped_stem run function arvore:quebrar/warped_stem
+execute positioned ~-1 ~1 ~1 if block ~ ~ ~ minecraft:warped_stem run function arvore:quebrar/warped_stem
+execute positioned ~1 ~1 ~ if block ~ ~ ~ minecraft:warped_stem run function arvore:quebrar/warped_stem
+execute positioned ~1 ~1 ~-1 if block ~ ~ ~ minecraft:warped_stem run function arvore:quebrar/warped_stem
+execute positioned ~1 ~1 ~1 if block ~ ~ ~ minecraft:warped_stem run function arvore:quebrar/warped_stem
+execute positioned ~ ~ ~-1 if block ~ ~ ~ minecraft:warped_stem run function arvore:quebrar/warped_stem
+execute positioned ~ ~ ~1 if block ~ ~ ~ minecraft:warped_stem run function arvore:quebrar/warped_stem
+execute positioned ~-1 ~ ~ if block ~ ~ ~ minecraft:warped_stem run function arvore:quebrar/warped_stem
+execute positioned ~-1 ~ ~-1 if block ~ ~ ~ minecraft:warped_stem run function arvore:quebrar/warped_stem
+execute positioned ~-1 ~ ~1 if block ~ ~ ~ minecraft:warped_stem run function arvore:quebrar/warped_stem
+execute positioned ~1 ~ ~ if block ~ ~ ~ minecraft:warped_stem run function arvore:quebrar/warped_stem
+execute positioned ~1 ~ ~-1 if block ~ ~ ~ minecraft:warped_stem run function arvore:quebrar/warped_stem
+execute positioned ~1 ~ ~1 if block ~ ~ ~ minecraft:warped_stem run function arvore:quebrar/warped_stem

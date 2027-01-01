@@ -1,0 +1,17 @@
+execute positioned ~ ~1 ~ if block ~ ~ ~ minecraft:oak_log run function arvore:quebrar/oak_log
+execute positioned ~ ~1 ~-1 if block ~ ~ ~ minecraft:oak_log run function arvore:quebrar/oak_log
+execute positioned ~ ~1 ~1 if block ~ ~ ~ minecraft:oak_log run function arvore:quebrar/oak_log
+execute positioned ~-1 ~1 ~ if block ~ ~ ~ minecraft:oak_log run function arvore:quebrar/oak_log
+execute positioned ~-1 ~1 ~-1 if block ~ ~ ~ minecraft:oak_log run function arvore:quebrar/oak_log
+execute positioned ~-1 ~1 ~1 if block ~ ~ ~ minecraft:oak_log run function arvore:quebrar/oak_log
+execute positioned ~1 ~1 ~ if block ~ ~ ~ minecraft:oak_log run function arvore:quebrar/oak_log
+execute positioned ~1 ~1 ~-1 if block ~ ~ ~ minecraft:oak_log run function arvore:quebrar/oak_log
+execute positioned ~1 ~1 ~1 if block ~ ~ ~ minecraft:oak_log run function arvore:quebrar/oak_log
+execute positioned ~ ~ ~-1 if block ~ ~ ~ minecraft:oak_log run function arvore:quebrar/oak_log
+execute positioned ~ ~ ~1 if block ~ ~ ~ minecraft:oak_log run function arvore:quebrar/oak_log
+execute positioned ~-1 ~ ~ if block ~ ~ ~ minecraft:oak_log run function arvore:quebrar/oak_log
+execute positioned ~-1 ~ ~-1 if block ~ ~ ~ minecraft:oak_log run function arvore:quebrar/oak_log
+execute positioned ~-1 ~ ~1 if block ~ ~ ~ minecraft:oak_log run function arvore:quebrar/oak_log
+execute positioned ~1 ~ ~ if block ~ ~ ~ minecraft:oak_log run function arvore:quebrar/oak_log
+execute positioned ~1 ~ ~-1 if block ~ ~ ~ minecraft:oak_log run function arvore:quebrar/oak_log
+execute positioned ~1 ~ ~1 if block ~ ~ ~ minecraft:oak_log run function arvore:quebrar/oak_log

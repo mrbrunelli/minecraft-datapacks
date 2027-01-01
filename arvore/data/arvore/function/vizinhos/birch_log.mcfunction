@@ -1,0 +1,17 @@
+execute positioned ~ ~1 ~ if block ~ ~ ~ minecraft:birch_log run function arvore:quebrar/birch_log
+execute positioned ~ ~1 ~-1 if block ~ ~ ~ minecraft:birch_log run function arvore:quebrar/birch_log
+execute positioned ~ ~1 ~1 if block ~ ~ ~ minecraft:birch_log run function arvore:quebrar/birch_log
+execute positioned ~-1 ~1 ~ if block ~ ~ ~ minecraft:birch_log run function arvore:quebrar/birch_log
+execute positioned ~-1 ~1 ~-1 if block ~ ~ ~ minecraft:birch_log run function arvore:quebrar/birch_log
+execute positioned ~-1 ~1 ~1 if block ~ ~ ~ minecraft:birch_log run function arvore:quebrar/birch_log
+execute positioned ~1 ~1 ~ if block ~ ~ ~ minecraft:birch_log run function arvore:quebrar/birch_log
+execute positioned ~1 ~1 ~-1 if block ~ ~ ~ minecraft:birch_log run function arvore:quebrar/birch_log
+execute positioned ~1 ~1 ~1 if block ~ ~ ~ minecraft:birch_log run function arvore:quebrar/birch_log
+execute positioned ~ ~ ~-1 if block ~ ~ ~ minecraft:birch_log run function arvore:quebrar/birch_log
+execute positioned ~ ~ ~1 if block ~ ~ ~ minecraft:birch_log run function arvore:quebrar/birch_log
+execute positioned ~-1 ~ ~ if block ~ ~ ~ minecraft:birch_log run function arvore:quebrar/birch_log
+execute positioned ~-1 ~ ~-1 if block ~ ~ ~ minecraft:birch_log run function arvore:quebrar/birch_log
+execute positioned ~-1 ~ ~1 if block ~ ~ ~ minecraft:birch_log run function arvore:quebrar/birch_log
+execute positioned ~1 ~ ~ if block ~ ~ ~ minecraft:birch_log run function arvore:quebrar/birch_log
+execute positioned ~1 ~ ~-1 if block ~ ~ ~ minecraft:birch_log run function arvore:quebrar/birch_log
+execute positioned ~1 ~ ~1 if block ~ ~ ~ minecraft:birch_log run function arvore:quebrar/birch_log

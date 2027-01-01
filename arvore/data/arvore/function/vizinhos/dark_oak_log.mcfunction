@@ -1,0 +1,17 @@
+execute positioned ~ ~1 ~ if block ~ ~ ~ minecraft:dark_oak_log run function arvore:quebrar/dark_oak_log
+execute positioned ~ ~1 ~-1 if block ~ ~ ~ minecraft:dark_oak_log run function arvore:quebrar/dark_oak_log
+execute positioned ~ ~1 ~1 if block ~ ~ ~ minecraft:dark_oak_log run function arvore:quebrar/dark_oak_log
+execute positioned ~-1 ~1 ~ if block ~ ~ ~ minecraft:dark_oak_log run function arvore:quebrar/dark_oak_log
+execute positioned ~-1 ~1 ~-1 if block ~ ~ ~ minecraft:dark_oak_log run function arvore:quebrar/dark_oak_log
+execute positioned ~-1 ~1 ~1 if block ~ ~ ~ minecraft:dark_oak_log run function arvore:quebrar/dark_oak_log
+execute positioned ~1 ~1 ~ if block ~ ~ ~ minecraft:dark_oak_log run function arvore:quebrar/dark_oak_log
+execute positioned ~1 ~1 ~-1 if block ~ ~ ~ minecraft:dark_oak_log run function arvore:quebrar/dark_oak_log
+execute positioned ~1 ~1 ~1 if block ~ ~ ~ minecraft:dark_oak_log run function arvore:quebrar/dark_oak_log
+execute positioned ~ ~ ~-1 if block ~ ~ ~ minecraft:dark_oak_log run function arvore:quebrar/dark_oak_log
+execute positioned ~ ~ ~1 if block ~ ~ ~ minecraft:dark_oak_log run function arvore:quebrar/dark_oak_log
+execute positioned ~-1 ~ ~ if block ~ ~ ~ minecraft:dark_oak_log run function arvore:quebrar/dark_oak_log
+execute positioned ~-1 ~ ~-1 if block ~ ~ ~ minecraft:dark_oak_log run function arvore:quebrar/dark_oak_log
+execute positioned ~-1 ~ ~1 if block ~ ~ ~ minecraft:dark_oak_log run function arvore:quebrar/dark_oak_log
+execute positioned ~1 ~ ~ if block ~ ~ ~ minecraft:dark_oak_log run function arvore:quebrar/dark_oak_log
+execute positioned ~1 ~ ~-1 if block ~ ~ ~ minecraft:dark_oak_log run function arvore:quebrar/dark_oak_log
+execute positioned ~1 ~ ~1 if block ~ ~ ~ minecraft:dark_oak_log run function arvore:quebrar/dark_oak_log

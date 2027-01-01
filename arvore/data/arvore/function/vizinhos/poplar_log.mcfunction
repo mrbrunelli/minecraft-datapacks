@@ -1,0 +1,17 @@
+execute positioned ~ ~1 ~ if block ~ ~ ~ minecraft:poplar_log run function arvore:quebrar/poplar_log
+execute positioned ~ ~1 ~-1 if block ~ ~ ~ minecraft:poplar_log run function arvore:quebrar/poplar_log
+execute positioned ~ ~1 ~1 if block ~ ~ ~ minecraft:poplar_log run function arvore:quebrar/poplar_log
+execute positioned ~-1 ~1 ~ if block ~ ~ ~ minecraft:poplar_log run function arvore:quebrar/poplar_log
+execute positioned ~-1 ~1 ~-1 if block ~ ~ ~ minecraft:poplar_log run function arvore:quebrar/poplar_log
+execute positioned ~-1 ~1 ~1 if block ~ ~ ~ minecraft:poplar_log run function arvore:quebrar/poplar_log
+execute positioned ~1 ~1 ~ if block ~ ~ ~ minecraft:poplar_log run function arvore:quebrar/poplar_log
+execute positioned ~1 ~1 ~-1 if block ~ ~ ~ minecraft:poplar_log run function arvore:quebrar/poplar_log
+execute positioned ~1 ~1 ~1 if block ~ ~ ~ minecraft:poplar_log run function arvore:quebrar/poplar_log
+execute positioned ~ ~ ~-1 if block ~ ~ ~ minecraft:poplar_log run function arvore:quebrar/poplar_log
+execute positioned ~ ~ ~1 if block ~ ~ ~ minecraft:poplar_log run function arvore:quebrar/poplar_log
+execute positioned ~-1 ~ ~ if block ~ ~ ~ minecraft:poplar_log run function arvore:quebrar/poplar_log
+execute positioned ~-1 ~ ~-1 if block ~ ~ ~ minecraft:poplar_log run function arvore:quebrar/poplar_log
+execute positioned ~-1 ~ ~1 if block ~ ~ ~ minecraft:poplar_log run function arvore:quebrar/poplar_log
+execute positioned ~1 ~ ~ if block ~ ~ ~ minecraft:poplar_log run function arvore:quebrar/poplar_log
+execute positioned ~1 ~ ~-1 if block ~ ~ ~ minecraft:poplar_log run function arvore:quebrar/poplar_log
+execute positioned ~1 ~ ~1 if block ~ ~ ~ minecraft:poplar_log run function arvore:quebrar/poplar_log

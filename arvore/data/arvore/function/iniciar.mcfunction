@@ -1,0 +1,14 @@
+scoreboard objectives add arv.n dummy
+scoreboard objectives add arv.acacia minecraft.mined:minecraft.acacia_log
+scoreboard objectives add arv.birch minecraft.mined:minecraft.birch_log
+scoreboard objectives add arv.cherry minecraft.mined:minecraft.cherry_log
+scoreboard objectives add arv.dark_oak minecraft.mined:minecraft.dark_oak_log
+scoreboard objectives add arv.jungle minecraft.mined:minecraft.jungle_log
+scoreboard objectives add arv.mangrove minecraft.mined:minecraft.mangrove_log
+scoreboard objectives add arv.oak minecraft.mined:minecraft.oak_log
+scoreboard objectives add arv.pale_oak minecraft.mined:minecraft.pale_oak_log
+scoreboard objectives add arv.poplar minecraft.mined:minecraft.poplar_log
+scoreboard objectives add arv.spruce minecraft.mined:minecraft.spruce_log
+scoreboard objectives add arv.crimson minecraft.mined:minecraft.crimson_stem
+scoreboard objectives add arv.warped minecraft.mined:minecraft.warped_stem
+scoreboard objectives add arv.cogumelo minecraft.mined:minecraft.mushroom_stem

@@ -1,0 +1,8 @@
+execute if biome ~ ~ ~ #mapa:mar1 run return run data modify storage mapa:t v set value ""
+execute if biome ~ ~ ~ #mapa:mar2 run return run data modify storage mapa:t v set value ""
+execute if biome ~ ~ ~ #mapa:mar3 run return run data modify storage mapa:t v set value ""
+execute if biome ~ ~ ~ #mapa:mar4 run return run data modify storage mapa:t v set value ""
+execute if biome ~ ~ ~ #mapa:mar5 run return run data modify storage mapa:t v set value ""
+execute if biome ~ ~ ~ #mapa:mar6 run return run data modify storage mapa:t v set value ""
+execute if biome ~ ~ ~ #mapa:mar7 run return run data modify storage mapa:t v set value ""
+data modify storage mapa:t v set value ""

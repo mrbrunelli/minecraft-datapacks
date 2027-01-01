@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "description": "Arvore: o machado derruba arvores, cogumelos gigantes e fungos do Nether",
+    "pack_format": 129,
+    "min_format": [
+      129,
+      0
+    ],
+    "max_format": [
+      129,
+      0
+    ]
+  }
+}

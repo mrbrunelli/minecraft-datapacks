@@ -1,0 +1,6 @@
+$data modify storage mapa:t k.c0 set from storage mapa:perto d$(d)."$(x0)_$(z)"
+$data modify storage mapa:t k.c1 set from storage mapa:perto d$(d)."$(x1)_$(z)"
+$data modify storage mapa:t k.c2 set from storage mapa:perto d$(d)."$(x2)_$(z)"
+$data modify storage mapa:t k.c3 set from storage mapa:perto d$(d)."$(x3)_$(z)"
+$data modify storage mapa:t k.c4 set from storage mapa:perto d$(d)."$(x4)_$(z)"
+$data modify storage mapa:t k.c5 set from storage mapa:perto d$(d)."$(x5)_$(z)"

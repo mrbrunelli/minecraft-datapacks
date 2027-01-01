@@ -1,0 +1,17 @@
+execute positioned ~ ~1 ~ if block ~ ~ ~ minecraft:mushroom_stem run function arvore:cogumelo/caule
+execute positioned ~ ~1 ~-1 if block ~ ~ ~ minecraft:mushroom_stem run function arvore:cogumelo/caule
+execute positioned ~ ~1 ~1 if block ~ ~ ~ minecraft:mushroom_stem run function arvore:cogumelo/caule
+execute positioned ~-1 ~1 ~ if block ~ ~ ~ minecraft:mushroom_stem run function arvore:cogumelo/caule
+execute positioned ~-1 ~1 ~-1 if block ~ ~ ~ minecraft:mushroom_stem run function arvore:cogumelo/caule
+execute positioned ~-1 ~1 ~1 if block ~ ~ ~ minecraft:mushroom_stem run function arvore:cogumelo/caule
+execute positioned ~1 ~1 ~ if block ~ ~ ~ minecraft:mushroom_stem run function arvore:cogumelo/caule
+execute positioned ~1 ~1 ~-1 if block ~ ~ ~ minecraft:mushroom_stem run function arvore:cogumelo/caule
+execute positioned ~1 ~1 ~1 if block ~ ~ ~ minecraft:mushroom_stem run function arvore:cogumelo/caule
+execute positioned ~ ~ ~-1 if block ~ ~ ~ minecraft:mushroom_stem run function arvore:cogumelo/caule
+execute positioned ~ ~ ~1 if block ~ ~ ~ minecraft:mushroom_stem run function arvore:cogumelo/caule
+execute positioned ~-1 ~ ~ if block ~ ~ ~ minecraft:mushroom_stem run function arvore:cogumelo/caule
+execute positioned ~-1 ~ ~-1 if block ~ ~ ~ minecraft:mushroom_stem run function arvore:cogumelo/caule
+execute positioned ~-1 ~ ~1 if block ~ ~ ~ minecraft:mushroom_stem run function arvore:cogumelo/caule
+execute positioned ~1 ~ ~ if block ~ ~ ~ minecraft:mushroom_stem run function arvore:cogumelo/caule
+execute positioned ~1 ~ ~-1 if block ~ ~ ~ minecraft:mushroom_stem run function arvore:cogumelo/caule
+execute positioned ~1 ~ ~1 if block ~ ~ ~ minecraft:mushroom_stem run function arvore:cogumelo/caule

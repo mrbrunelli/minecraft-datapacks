@@ -1,0 +1,10 @@
+# dados locais e do mundo: nunca publicar
+.claude/
+backup/
+saves/
+logs/
+*.dat
+*.dat_old
+*.log
+.env*
+__pycache__/

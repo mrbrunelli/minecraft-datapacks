@@ -1,0 +1,72 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "Minimapa",
+  "external_title": "Minimapa",
+  "columns": 1,
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "Com o mapa grande aberto, o zoom muda o mapa grande. Agachar também fecha.",
+        "color": "gray"
+      },
+      "width": 300
+    }
+  ],
+  "actions": [
+    {
+      "label": "Abrir/fechar mapa grande",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger mapa set 1011"
+      }
+    },
+    {
+      "label": "Zoom (do mapa que está na tela)",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger mapa set 1010"
+      }
+    },
+    {
+      "label": "Marcações...",
+      "width": 200,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "mapa:marcas"
+      }
+    },
+    {
+      "label": "Ligar/desligar minimapa",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger mapa set 1"
+      }
+    },
+    {
+      "label": "Ligar/desligar bússola",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger mapa set 1012"
+      }
+    },
+    {
+      "label": "Posição e tamanho...",
+      "width": 200,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "mapa:ajustes"
+      }
+    }
+  ],
+  "exit_action": {
+    "label": {
+      "translate": "gui.back"
+    },
+    "width": 200
+  }
+}

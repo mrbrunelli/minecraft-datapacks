@@ -1,0 +1,5 @@
+function mapa:grade
+execute store result score #k mm.v run data get storage mapa:t ml[0].t
+execute store result storage mapa:t e.k int 1 run scoreboard players add #k mm.v 3
+data modify storage mapa:t e.cor set from storage mapa:t ml[0].c
+function mapa:icone with storage mapa:t e

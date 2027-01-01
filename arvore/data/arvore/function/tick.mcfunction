@@ -1,0 +1,13 @@
+execute as @a[scores={arv.acacia=1..}] at @s run function arvore:cortou/acacia_log
+execute as @a[scores={arv.birch=1..}] at @s run function arvore:cortou/birch_log
+execute as @a[scores={arv.cherry=1..}] at @s run function arvore:cortou/cherry_log
+execute as @a[scores={arv.dark_oak=1..}] at @s run function arvore:cortou/dark_oak_log
+execute as @a[scores={arv.jungle=1..}] at @s run function arvore:cortou/jungle_log
+execute as @a[scores={arv.mangrove=1..}] at @s run function arvore:cortou/mangrove_log
+execute as @a[scores={arv.oak=1..}] at @s run function arvore:cortou/oak_log
+execute as @a[scores={arv.pale_oak=1..}] at @s run function arvore:cortou/pale_oak_log
+execute as @a[scores={arv.poplar=1..}] at @s run function arvore:cortou/poplar_log
+execute as @a[scores={arv.spruce=1..}] at @s run function arvore:cortou/spruce_log
+execute as @a[scores={arv.crimson=1..}] at @s run function arvore:cortou/crimson_stem
+execute as @a[scores={arv.warped=1..}] at @s run function arvore:cortou/warped_stem
+execute as @a[scores={arv.cogumelo=1..}] at @s run function arvore:cogumelo/cortou

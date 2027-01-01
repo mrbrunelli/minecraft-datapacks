@@ -1,0 +1,80 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "Posição e tamanho",
+  "external_title": "Posição e tamanho do mapa",
+  "columns": 1,
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "Escolha o tamanho da sua interface (Opções > Vídeo) e ajuste se precisar.",
+        "color": "gray"
+      },
+      "width": 300
+    }
+  ],
+  "actions": [
+    {
+      "label": "Interface 2",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger mapa set 473"
+      }
+    },
+    {
+      "label": "Interface 3",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger mapa set 313"
+      }
+    },
+    {
+      "label": "Interface 4 ou automática",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger mapa set 233"
+      }
+    },
+    {
+      "label": "<< Empurrar para a esquerda",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger mapa set 1001"
+      }
+    },
+    {
+      "label": "Empurrar para a direita >>",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger mapa set 1002"
+      }
+    },
+    {
+      "label": "Mapa grande: menor/maior",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger mapa set 1014"
+      }
+    },
+    {
+      "label": "Mapa grande: mudar zoom",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger mapa set 1013"
+      }
+    }
+  ],
+  "exit_action": {
+    "label": {
+      "translate": "gui.back"
+    },
+    "width": 200
+  }
+}

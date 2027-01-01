@@ -1,0 +1,17 @@
+execute positioned ~ ~1 ~ if block ~ ~ ~ minecraft:crimson_stem run function arvore:quebrar/crimson_stem
+execute positioned ~ ~1 ~-1 if block ~ ~ ~ minecraft:crimson_stem run function arvore:quebrar/crimson_stem
+execute positioned ~ ~1 ~1 if block ~ ~ ~ minecraft:crimson_stem run function arvore:quebrar/crimson_stem
+execute positioned ~-1 ~1 ~ if block ~ ~ ~ minecraft:crimson_stem run function arvore:quebrar/crimson_stem
+execute positioned ~-1 ~1 ~-1 if block ~ ~ ~ minecraft:crimson_stem run function arvore:quebrar/crimson_stem
+execute positioned ~-1 ~1 ~1 if block ~ ~ ~ minecraft:crimson_stem run function arvore:quebrar/crimson_stem
+execute positioned ~1 ~1 ~ if block ~ ~ ~ minecraft:crimson_stem run function arvore:quebrar/crimson_stem
+execute positioned ~1 ~1 ~-1 if block ~ ~ ~ minecraft:crimson_stem run function arvore:quebrar/crimson_stem
+execute positioned ~1 ~1 ~1 if block ~ ~ ~ minecraft:crimson_stem run function arvore:quebrar/crimson_stem
+execute positioned ~ ~ ~-1 if block ~ ~ ~ minecraft:crimson_stem run function arvore:quebrar/crimson_stem
+execute positioned ~ ~ ~1 if block ~ ~ ~ minecraft:crimson_stem run function arvore:quebrar/crimson_stem
+execute positioned ~-1 ~ ~ if block ~ ~ ~ minecraft:crimson_stem run function arvore:quebrar/crimson_stem
+execute positioned ~-1 ~ ~-1 if block ~ ~ ~ minecraft:crimson_stem run function arvore:quebrar/crimson_stem
+execute positioned ~-1 ~ ~1 if block ~ ~ ~ minecraft:crimson_stem run function arvore:quebrar/crimson_stem
+execute positioned ~1 ~ ~ if block ~ ~ ~ minecraft:crimson_stem run function arvore:quebrar/crimson_stem
+execute positioned ~1 ~ ~-1 if block ~ ~ ~ minecraft:crimson_stem run function arvore:quebrar/crimson_stem
+execute positioned ~1 ~ ~1 if block ~ ~ ~ minecraft:crimson_stem run function arvore:quebrar/crimson_stem

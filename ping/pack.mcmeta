@@ -1,0 +1,8 @@
+{
+  "pack": {
+    "description": "Ping: Shift + Ctrl marca o que voce esta olhando",
+    "pack_format": 129,
+    "min_format": [129, 0],
+    "max_format": [129, 0]
+  }
+}

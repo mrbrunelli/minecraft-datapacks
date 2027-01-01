@@ -1,0 +1,17 @@
+execute positioned ~ ~1 ~ if block ~ ~ ~ minecraft:mangrove_log run function arvore:quebrar/mangrove_log
+execute positioned ~ ~1 ~-1 if block ~ ~ ~ minecraft:mangrove_log run function arvore:quebrar/mangrove_log
+execute positioned ~ ~1 ~1 if block ~ ~ ~ minecraft:mangrove_log run function arvore:quebrar/mangrove_log
+execute positioned ~-1 ~1 ~ if block ~ ~ ~ minecraft:mangrove_log run function arvore:quebrar/mangrove_log
+execute positioned ~-1 ~1 ~-1 if block ~ ~ ~ minecraft:mangrove_log run function arvore:quebrar/mangrove_log
+execute positioned ~-1 ~1 ~1 if block ~ ~ ~ minecraft:mangrove_log run function arvore:quebrar/mangrove_log
+execute positioned ~1 ~1 ~ if block ~ ~ ~ minecraft:mangrove_log run function arvore:quebrar/mangrove_log
+execute positioned ~1 ~1 ~-1 if block ~ ~ ~ minecraft:mangrove_log run function arvore:quebrar/mangrove_log
+execute positioned ~1 ~1 ~1 if block ~ ~ ~ minecraft:mangrove_log run function arvore:quebrar/mangrove_log
+execute positioned ~ ~ ~-1 if block ~ ~ ~ minecraft:mangrove_log run function arvore:quebrar/mangrove_log
+execute positioned ~ ~ ~1 if block ~ ~ ~ minecraft:mangrove_log run function arvore:quebrar/mangrove_log
+execute positioned ~-1 ~ ~ if block ~ ~ ~ minecraft:mangrove_log run function arvore:quebrar/mangrove_log
+execute positioned ~-1 ~ ~-1 if block ~ ~ ~ minecraft:mangrove_log run function arvore:quebrar/mangrove_log
+execute positioned ~-1 ~ ~1 if block ~ ~ ~ minecraft:mangrove_log run function arvore:quebrar/mangrove_log
+execute positioned ~1 ~ ~ if block ~ ~ ~ minecraft:mangrove_log run function arvore:quebrar/mangrove_log
+execute positioned ~1 ~ ~-1 if block ~ ~ ~ minecraft:mangrove_log run function arvore:quebrar/mangrove_log
+execute positioned ~1 ~ ~1 if block ~ ~ ~ minecraft:mangrove_log run function arvore:quebrar/mangrove_log

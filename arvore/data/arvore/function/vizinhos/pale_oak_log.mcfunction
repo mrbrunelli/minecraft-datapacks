@@ -1,0 +1,17 @@
+execute positioned ~ ~1 ~ if block ~ ~ ~ minecraft:pale_oak_log run function arvore:quebrar/pale_oak_log
+execute positioned ~ ~1 ~-1 if block ~ ~ ~ minecraft:pale_oak_log run function arvore:quebrar/pale_oak_log
+execute positioned ~ ~1 ~1 if block ~ ~ ~ minecraft:pale_oak_log run function arvore:quebrar/pale_oak_log
+execute positioned ~-1 ~1 ~ if block ~ ~ ~ minecraft:pale_oak_log run function arvore:quebrar/pale_oak_log
+execute positioned ~-1 ~1 ~-1 if block ~ ~ ~ minecraft:pale_oak_log run function arvore:quebrar/pale_oak_log
+execute positioned ~-1 ~1 ~1 if block ~ ~ ~ minecraft:pale_oak_log run function arvore:quebrar/pale_oak_log
+execute positioned ~1 ~1 ~ if block ~ ~ ~ minecraft:pale_oak_log run function arvore:quebrar/pale_oak_log
+execute positioned ~1 ~1 ~-1 if block ~ ~ ~ minecraft:pale_oak_log run function arvore:quebrar/pale_oak_log
+execute positioned ~1 ~1 ~1 if block ~ ~ ~ minecraft:pale_oak_log run function arvore:quebrar/pale_oak_log
+execute positioned ~ ~ ~-1 if block ~ ~ ~ minecraft:pale_oak_log run function arvore:quebrar/pale_oak_log
+execute positioned ~ ~ ~1 if block ~ ~ ~ minecraft:pale_oak_log run function arvore:quebrar/pale_oak_log
+execute positioned ~-1 ~ ~ if block ~ ~ ~ minecraft:pale_oak_log run function arvore:quebrar/pale_oak_log
+execute positioned ~-1 ~ ~-1 if block ~ ~ ~ minecraft:pale_oak_log run function arvore:quebrar/pale_oak_log
+execute positioned ~-1 ~ ~1 if block ~ ~ ~ minecraft:pale_oak_log run function arvore:quebrar/pale_oak_log
+execute positioned ~1 ~ ~ if block ~ ~ ~ minecraft:pale_oak_log run function arvore:quebrar/pale_oak_log
+execute positioned ~1 ~ ~-1 if block ~ ~ ~ minecraft:pale_oak_log run function arvore:quebrar/pale_oak_log
+execute positioned ~1 ~ ~1 if block ~ ~ ~ minecraft:pale_oak_log run function arvore:quebrar/pale_oak_log

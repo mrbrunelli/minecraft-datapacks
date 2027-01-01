@@ -1,0 +1,17 @@
+execute positioned ~ ~1 ~ if block ~ ~ ~ minecraft:spruce_log run function arvore:quebrar/spruce_log
+execute positioned ~ ~1 ~-1 if block ~ ~ ~ minecraft:spruce_log run function arvore:quebrar/spruce_log
+execute positioned ~ ~1 ~1 if block ~ ~ ~ minecraft:spruce_log run function arvore:quebrar/spruce_log
+execute positioned ~-1 ~1 ~ if block ~ ~ ~ minecraft:spruce_log run function arvore:quebrar/spruce_log
+execute positioned ~-1 ~1 ~-1 if block ~ ~ ~ minecraft:spruce_log run function arvore:quebrar/spruce_log
+execute positioned ~-1 ~1 ~1 if block ~ ~ ~ minecraft:spruce_log run function arvore:quebrar/spruce_log
+execute positioned ~1 ~1 ~ if block ~ ~ ~ minecraft:spruce_log run function arvore:quebrar/spruce_log
+execute positioned ~1 ~1 ~-1 if block ~ ~ ~ minecraft:spruce_log run function arvore:quebrar/spruce_log
+execute positioned ~1 ~1 ~1 if block ~ ~ ~ minecraft:spruce_log run function arvore:quebrar/spruce_log
+execute positioned ~ ~ ~-1 if block ~ ~ ~ minecraft:spruce_log run function arvore:quebrar/spruce_log
+execute positioned ~ ~ ~1 if block ~ ~ ~ minecraft:spruce_log run function arvore:quebrar/spruce_log
+execute positioned ~-1 ~ ~ if block ~ ~ ~ minecraft:spruce_log run function arvore:quebrar/spruce_log
+execute positioned ~-1 ~ ~-1 if block ~ ~ ~ minecraft:spruce_log run function arvore:quebrar/spruce_log
+execute positioned ~-1 ~ ~1 if block ~ ~ ~ minecraft:spruce_log run function arvore:quebrar/spruce_log
+execute positioned ~1 ~ ~ if block ~ ~ ~ minecraft:spruce_log run function arvore:quebrar/spruce_log
+execute positioned ~1 ~ ~-1 if block ~ ~ ~ minecraft:spruce_log run function arvore:quebrar/spruce_log
+execute positioned ~1 ~ ~1 if block ~ ~ ~ minecraft:spruce_log run function arvore:quebrar/spruce_log

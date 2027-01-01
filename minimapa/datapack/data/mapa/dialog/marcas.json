@@ -1,0 +1,96 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "Marcações",
+  "external_title": "Marcações do mapa",
+  "columns": 2,
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "Marca onde você está. Com um ping seu ativo, marca o lugar do ping.",
+        "color": "gray"
+      },
+      "width": 300
+    }
+  ],
+  "actions": [
+    {
+      "label": "Base",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger mapa set 1021"
+      }
+    },
+    {
+      "label": "Baú",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger mapa set 1022"
+      }
+    },
+    {
+      "label": "Mina",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger mapa set 1023"
+      }
+    },
+    {
+      "label": "Perigo",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger mapa set 1024"
+      }
+    },
+    {
+      "label": "Portal",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger mapa set 1025"
+      }
+    },
+    {
+      "label": "Fazenda",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger mapa set 1026"
+      }
+    },
+    {
+      "label": "Favorito",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger mapa set 1027"
+      }
+    },
+    {
+      "label": "Vila",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger mapa set 1028"
+      }
+    },
+    {
+      "label": "Apagar a mais próxima",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger mapa set 1030"
+      }
+    }
+  ],
+  "exit_action": {
+    "label": {
+      "translate": "gui.back"
+    },
+    "width": 200
+  }
+}

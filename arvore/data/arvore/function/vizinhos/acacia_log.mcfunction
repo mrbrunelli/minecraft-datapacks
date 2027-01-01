@@ -1,0 +1,17 @@
+execute positioned ~ ~1 ~ if block ~ ~ ~ minecraft:acacia_log run function arvore:quebrar/acacia_log
+execute positioned ~ ~1 ~-1 if block ~ ~ ~ minecraft:acacia_log run function arvore:quebrar/acacia_log
+execute positioned ~ ~1 ~1 if block ~ ~ ~ minecraft:acacia_log run function arvore:quebrar/acacia_log
+execute positioned ~-1 ~1 ~ if block ~ ~ ~ minecraft:acacia_log run function arvore:quebrar/acacia_log
+execute positioned ~-1 ~1 ~-1 if block ~ ~ ~ minecraft:acacia_log run function arvore:quebrar/acacia_log
+execute positioned ~-1 ~1 ~1 if block ~ ~ ~ minecraft:acacia_log run function arvore:quebrar/acacia_log
+execute positioned ~1 ~1 ~ if block ~ ~ ~ minecraft:acacia_log run function arvore:quebrar/acacia_log
+execute positioned ~1 ~1 ~-1 if block ~ ~ ~ minecraft:acacia_log run function arvore:quebrar/acacia_log
+execute positioned ~1 ~1 ~1 if block ~ ~ ~ minecraft:acacia_log run function arvore:quebrar/acacia_log
+execute positioned ~ ~ ~-1 if block ~ ~ ~ minecraft:acacia_log run function arvore:quebrar/acacia_log
+execute positioned ~ ~ ~1 if block ~ ~ ~ minecraft:acacia_log run function arvore:quebrar/acacia_log
+execute positioned ~-1 ~ ~ if block ~ ~ ~ minecraft:acacia_log run function arvore:quebrar/acacia_log
+execute positioned ~-1 ~ ~-1 if block ~ ~ ~ minecraft:acacia_log run function arvore:quebrar/acacia_log
+execute positioned ~-1 ~ ~1 if block ~ ~ ~ minecraft:acacia_log run function arvore:quebrar/acacia_log
+execute positioned ~1 ~ ~ if block ~ ~ ~ minecraft:acacia_log run function arvore:quebrar/acacia_log
+execute positioned ~1 ~ ~-1 if block ~ ~ ~ minecraft:acacia_log run function arvore:quebrar/acacia_log
+execute positioned ~1 ~ ~1 if block ~ ~ ~ minecraft:acacia_log run function arvore:quebrar/acacia_log
