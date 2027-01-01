@@ -32,19 +32,23 @@ Você precisa apenas das texturas do minimapa. Árvore e ping não usam textura 
 
 ### Jeito fácil (Windows)
 
-1. Baixe [InstalarMinimapa.exe](https://github.com/mrbrunelli/minecraft-datapacks/raw/main/dist/InstalarMinimapa.exe).
-2. Feche o Minecraft, abra o programa e clique em **Instalar**.
+1. Baixe o [**InstalarMinimapa.exe**](https://github.com/mrbrunelli/minecraft-datapacks/raw/main/dist/InstalarMinimapa.exe).
+2. Feche o Minecraft.
+3. Abra o programa e clique em **Instalar**.
 
-Ele baixa as texturas mais recentes, coloca na pasta certa e ativa no jogo. Para atualizar, é só abrir e clicar de novo. Não precisa de administrador.
+![Janela do instalador com o botão Instalar e a mensagem "Pronto! Texturas instaladas e ativadas."](imagens/instalador.png)
 
-O programa não tem assinatura digital paga, então o Windows pode mostrar "O Windows protegeu o computador". Se você baixou daqui e quer continuar, clique em **Mais informações > Executar assim mesmo**. Se preferir não usar, siga o jeito manual. O código está em [instalador/Instalador.cs](instalador/Instalador.cs).
+Ele baixa as texturas mais recentes, coloca na pasta certa e já ativa no jogo. Seus outros pacotes continuam ativados, e não precisa de administrador.
 
-Usa CurseForge, Prism ou outro launcher? Clique em **Outra pasta...** e escolha a pasta da sua instância, a que tem `resourcepacks` ou `saves` dentro.
+- **Saiu versão nova?** Abra o mesmo programa e clique em Instalar de novo.
+- **Apareceu "O Windows protegeu o computador"?** É porque o programa não tem assinatura digital, que é paga. Se você baixou daqui e quer continuar, clique em **Mais informações > Executar assim mesmo**. O código está aberto em [instalador/Instalador.cs](instalador/Instalador.cs).
+- **Usa CurseForge, Prism ou outro launcher?** Clique em **Outra pasta...** e escolha a pasta da sua instância, a que tem `resourcepacks` ou `saves` dentro.
+- **Mac ou Linux?** O programa só funciona no Windows. Siga o jeito manual, abaixo.
 
 ### Jeito manual
 
 1. Baixe [minimapa-texturas.zip](https://github.com/mrbrunelli/minecraft-datapacks/raw/main/dist/minimapa-texturas.zip).
-2. Feche o Minecraft e coloque o zip, **sem extrair**, em `%appdata%\.minecraft\resourcepacks`. Se já houver um com o mesmo nome, substitua.
+2. Feche o Minecraft e coloque o zip, **sem extrair**, em `%appdata%\.minecraft\resourcepacks` (no Mac, `~/Library/Application Support/minecraft/resourcepacks`; no Linux, `~/.minecraft/resourcepacks`). Se já houver um com o mesmo nome, substitua.
 3. No jogo, ative em **Opções > Pacotes de Recursos**.
 
 ## Vou instalar no meu mundo
