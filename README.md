@@ -10,6 +10,67 @@ O objetivo do projeto é ter esses recursos em um **Minecraft Realms**, que não
 | **arvore** | Com machado e sem agachar, derruba a árvore inteira, cogumelos gigantes e fungos do Nether |
 | **ping** | Shift + Ctrl (agachar + correr) marca o lugar para onde você está olhando |
 
+## O que eu preciso fazer?
+
+São dois programas para Windows, e **cada pessoa usa só um**:
+
+| Quem é você | Programa | Quando usar |
+| --- | --- | --- |
+| **Dono do Realms** | [AtualizarRealms.exe](https://github.com/mrbrunelli/minecraft-datapacks/raw/main/dist/AtualizarRealms.exe) | Sempre que sair versão nova |
+| **Amigo que joga no Realms** | [InstalarMinimapa.exe](https://github.com/mrbrunelli/minecraft-datapacks/raw/main/dist/InstalarMinimapa.exe) | Na primeira vez e sempre que sair versão nova |
+
+O dono **não precisa** do InstalarMinimapa: o AtualizarRealms também instala as texturas dele.
+
+### Sou o dono do Realms
+
+1. Peça para todo mundo sair do Realms. O que alguém jogar durante a atualização se perde.
+2. Abra o **AtualizarRealms.exe** e deixe a janela aberta.
+3. No Minecraft, abra as configurações do Realms, vá em **Cópias do mundo** e clique em **Baixar último**. Não abra esse mundo.
+4. Espere a janela do programa mostrar **Pronto! Pode enviar ao Realms**. Antes disso, não envie.
+5. De volta ao Realms, clique em **Carregar mundo** e escolha o mundo que o programa mostrou. Se houver nomes parecidos, confira a data e a hora.
+6. Quando o envio terminar, **feche o Minecraft** e espere o programa mostrar **Suas texturas estão em dia**.
+7. Abra o Minecraft, entre no Realms e avise seus amigos para atualizarem as texturas.
+
+![Janela do atualizador com a mensagem "Pronto! Pode enviar ao Realms" e o nome do mundo](imagens/atualizador.png)
+
+**O mapa continua igual ao de antes?** O mundo enviado provavelmente não passou pelo programa. Refaça desde o passo 1.
+
+O programa troca só os datapacks deste projeto que o mundo já tem e guarda os anteriores em `.minecraft/atualizador-realms-copias`. Se esquecer de abri-lo antes de baixar, abra em até 30 minutos: ele instala do mesmo jeito. **É a primeira vez, e o mundo ainda não tem os datapacks?** Comece por [Primeira instalação](#primeira-instalação).
+
+### Sou amigo e só vou jogar
+
+1. Feche o Minecraft.
+2. Abra o **InstalarMinimapa.exe** e clique em **Instalar**.
+3. Abra o Minecraft e entre no Realms.
+
+![Janela do instalador com o botão Instalar e a mensagem "Pronto! Texturas instaladas e ativadas."](imagens/instalador.png)
+
+Não precisa baixar mundo nem mexer em pastas. Seus outros pacotes de texturas continuam ativados.
+
+### Dúvidas
+
+- **Apareceu "O Windows protegeu o computador"?** É porque os programas não têm assinatura digital, que é paga. Se você baixou daqui e quer continuar, clique em **Mais informações > Executar assim mesmo**. O código está aberto na pasta [instalador](instalador).
+- **Usa CurseForge, Prism ou outro launcher?** Clique em **Outra pasta...** e escolha a pasta da sua instância, a que tem `resourcepacks` ou `saves` dentro.
+- **Mac ou Linux?** Os programas só funcionam no Windows. Siga o jeito manual, abaixo.
+
+### Texturas pelo jeito manual
+
+1. Baixe [minimapa-texturas.zip](https://github.com/mrbrunelli/minecraft-datapacks/raw/main/dist/minimapa-texturas.zip).
+2. Feche o Minecraft e coloque o zip, **sem extrair**, em `%appdata%\.minecraft\resourcepacks` (no Mac, `~/Library/Application Support/minecraft/resourcepacks`; no Linux, `~/.minecraft/resourcepacks`). Se já houver um com o mesmo nome, substitua.
+3. No jogo, ative em **Opções > Pacotes de Recursos**.
+
+## Primeira instalação
+
+Com o mundo fechado, coloque na pasta `datapacks` dele, sem extrair:
+
+- [minimapa-datapack.zip](https://github.com/mrbrunelli/minecraft-datapacks/raw/main/dist/minimapa-datapack.zip) (cada jogador também precisa das texturas)
+- [arvore-datapack.zip](https://github.com/mrbrunelli/minecraft-datapacks/raw/main/dist/arvore-datapack.zip)
+- [ping-datapack.zip](https://github.com/mrbrunelli/minecraft-datapacks/raw/main/dist/ping-datapack.zip)
+
+No Realms, faça isso uma vez no mundo baixado: **Baixar último**, coloque os zips, abra o mundo no modo um jogador para conferir, saia e use **Carregar mundo**. Ninguém deve jogar nesse meio-tempo. Depois disso, as atualizações são com o AtualizarRealms.
+
+Para tirar o minimapa, rode antes `/function mapa:remover`.
+
 ## Como está ficando
 
 **Mapa grande**, com relevo, biomas, profundidade da água, bichos e marcações:
@@ -25,61 +86,6 @@ O objetivo do projeto é ter esses recursos em um **Minecraft Realms**, que não
 ![Bússola com graus, pontos cardeais e ícones de marcações](imagens/bussola.png)
 
 *Imagens montadas fora do jogo com as mesmas texturas e os dados que o servidor envia, em um mundo de demonstração. O fundo azul é só ilustrativo.*
-
-## Vou só entrar no mundo de alguém
-
-Você precisa apenas das texturas do minimapa. Árvore e ping não usam textura nenhuma.
-
-### Jeito fácil (Windows)
-
-1. Baixe o [**InstalarMinimapa.exe**](https://github.com/mrbrunelli/minecraft-datapacks/raw/main/dist/InstalarMinimapa.exe).
-2. Feche o Minecraft.
-3. Abra o programa e clique em **Instalar**.
-
-![Janela do instalador com o botão Instalar e a mensagem "Pronto! Texturas instaladas e ativadas."](imagens/instalador.png)
-
-Ele baixa as texturas mais recentes, coloca na pasta certa e já ativa no jogo. Seus outros pacotes continuam ativados, e não precisa de administrador.
-
-- **Saiu versão nova?** Abra o mesmo programa e clique em Instalar de novo.
-- **Apareceu "O Windows protegeu o computador"?** É porque o programa não tem assinatura digital, que é paga. Se você baixou daqui e quer continuar, clique em **Mais informações > Executar assim mesmo**. O código está aberto em [instalador/Instalador.cs](instalador/Instalador.cs).
-- **Usa CurseForge, Prism ou outro launcher?** Clique em **Outra pasta...** e escolha a pasta da sua instância, a que tem `resourcepacks` ou `saves` dentro.
-- **Mac ou Linux?** O programa só funciona no Windows. Siga o jeito manual, abaixo.
-
-### Jeito manual
-
-1. Baixe [minimapa-texturas.zip](https://github.com/mrbrunelli/minecraft-datapacks/raw/main/dist/minimapa-texturas.zip).
-2. Feche o Minecraft e coloque o zip, **sem extrair**, em `%appdata%\.minecraft\resourcepacks` (no Mac, `~/Library/Application Support/minecraft/resourcepacks`; no Linux, `~/.minecraft/resourcepacks`). Se já houver um com o mesmo nome, substitua.
-3. No jogo, ative em **Opções > Pacotes de Recursos**.
-
-## Vou instalar no meu mundo
-
-Com o mundo fechado, coloque na pasta `datapacks` dele, sem extrair:
-
-- [minimapa-datapack.zip](https://github.com/mrbrunelli/minecraft-datapacks/raw/main/dist/minimapa-datapack.zip) (cada jogador também precisa das texturas acima)
-- [arvore-datapack.zip](https://github.com/mrbrunelli/minecraft-datapacks/raw/main/dist/arvore-datapack.zip)
-- [ping-datapack.zip](https://github.com/mrbrunelli/minecraft-datapacks/raw/main/dist/ping-datapack.zip)
-
-Para tirar o minimapa, rode antes `/function mapa:remover`.
-
-### No Realms
-
-1. Baixe o mundo do Realms e coloque os datapacks na pasta `datapacks` dele, como acima.
-2. Abra o mundo no modo um jogador para conferir e saia.
-3. Envie o mundo de volta para o Realms.
-
-#### Atualizar depois (Windows)
-
-Com os datapacks já no mundo, o [**AtualizarRealms.exe**](https://github.com/mrbrunelli/minecraft-datapacks/raw/main/dist/AtualizarRealms.exe) faz a troca sozinho:
-
-1. Abra o programa e deixe a janela aberta.
-2. No Minecraft, baixe o mundo do Realms. Não precisa fechar o jogo, só não abra o mundo.
-3. Espere aparecer **Pronto!** e só então envie o mundo que ele mostrar. Se enviar antes, o Realms continua com a versão antiga.
-
-![Janela do atualizador com a mensagem "Pronto! Pode enviar ao Realms" e o nome do mundo](imagens/atualizador.png)
-
-Se você baixou o mundo há menos de 30 minutos e esqueceu de abrir o programa, abra agora: ele instala do mesmo jeito. Ele troca só os datapacks deste projeto que o mundo já tem e guarda os anteriores em `.minecraft/atualizador-realms-copias`. Suas texturas são trocadas quando você fechar o jogo. Os outros jogadores atualizam as deles com o `InstalarMinimapa.exe`.
-
-O envio **substitui** o mundo online: ninguém deve jogar no Realms entre o download e o envio, senão esse progresso se perde.
 
 ## Usando o minimapa
 

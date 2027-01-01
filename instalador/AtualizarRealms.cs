@@ -203,7 +203,9 @@ public class JanelaRealms : Form
         pasta.Text = "Pasta do Minecraft:\n" + alvo;
         Botao(false);
         Dizer("Conferindo...", "", Color.Black);
-        Shown += delegate { aviso.Visible = true; Thread t = new Thread(Laco); t.IsBackground = true; t.Start(); };
+        // Sem botao selecionado: uma tecla apertada no jogo nao pode acionar nada aqui
+        instalar.TabStop = outra.TabStop = false;
+        Shown += delegate { ActiveControl = null; aviso.Visible = true; Thread t = new Thread(Laco); t.IsBackground = true; t.Start(); };
         FormClosed += delegate { fim = true; acorda.Set(); aviso.Visible = false; aviso.Dispose(); };
     }
 
