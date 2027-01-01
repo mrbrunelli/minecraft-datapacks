@@ -212,7 +212,8 @@ for gi, g in enumerate(gs):
     dump(T / f'g{gi}.json', {'values': [f'#mapa:cor/c{i}' for i in g]})
 dump(T / 'relva.json', {'values': ['minecraft:' + b for b in RELVA if b in blocos]})
 dump(T / 'folha.json', {'values': ['minecraft:' + b for b in FOLHA]})
-capas = ['snow', 'moss_carpet', 'pale_moss_carpet', 'pink_petals', 'wildflowers', 'leaf_litter'] + [b for b in blocos if b.endswith('_carpet') and 'moss' not in b]
+# Sem a serapilheira: a textura dela e cinza e mancharia o chao das florestas
+capas = ['snow', 'moss_carpet', 'pale_moss_carpet', 'pink_petals', 'wildflowers'] + [b for b in blocos if b.endswith('_carpet') and 'moss' not in b]
 dump(DP / 'tags/block/capa.json', {'values': ['minecraft:' + b for b in capas if b in blocos]})
 for k in cb:
     for i, (_, bs) in enumerate(cb[k]):

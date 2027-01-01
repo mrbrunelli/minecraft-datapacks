@@ -8,6 +8,22 @@ Três datapacks para Minecraft Java **26.4.1**. Não precisam de mods.
 | **arvore** | Com machado e sem agachar, derruba a árvore inteira, cogumelos gigantes e fungos do Nether |
 | **ping** | Shift + Ctrl (agachar + correr) marca o lugar para onde você está olhando |
 
+## Como está ficando
+
+**Mapa grande**, com relevo, biomas, profundidade da água e marcações:
+
+![Mapa grande mostrando floresta, praia e mar, com marcações e a posição do jogador](imagens/mapa-grande.png)
+
+**Minimapa** em dois níveis de zoom. Borda verde é bicho pacífico; vermelha, hostil:
+
+![Minimapa com rostos de bichos, pontos cardeais, coordenadas e hora](imagens/minimapa.png)
+
+**Bússola**, com a direção das marcações:
+
+![Bússola com graus, pontos cardeais e ícones de marcações](imagens/bussola.png)
+
+*Imagens montadas fora do jogo com as mesmas texturas e os dados que o servidor envia, em um mundo de demonstração. O fundo azul é só ilustrativo.*
+
 ## Vou só entrar no mundo de alguém
 
 Você precisa apenas das texturas do minimapa:
