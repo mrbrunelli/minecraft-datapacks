@@ -2,6 +2,8 @@
 
 Três datapacks para Minecraft Java **26.4.1**. Não precisam de mods.
 
+O objetivo do projeto é ter esses recursos em um **Minecraft Realms**, que não aceita mods nem plugins, mas aceita datapacks. Por isso tudo aqui é feito só com datapacks e um pacote de texturas.
+
 | Datapack | O que faz |
 | --- | --- |
 | **minimapa** | Minimapa com relevo e bichos, bússola, mapa grande e marcações compartilhadas |
@@ -43,6 +45,14 @@ Com o mundo fechado, coloque na pasta `datapacks` dele, sem extrair:
 - [ping-datapack.zip](https://github.com/mrbrunelli/minecraft-datapacks/raw/main/dist/ping-datapack.zip)
 
 Para tirar o minimapa, rode antes `/function mapa:remover`.
+
+### No Realms
+
+1. Baixe o mundo do Realms e coloque os datapacks na pasta `datapacks` dele, como acima.
+2. Abra o mundo no modo um jogador para conferir e saia.
+3. Envie o mundo de volta para o Realms.
+
+O envio **substitui** o mundo online: ninguém deve jogar no Realms entre o download e o envio, senão esse progresso se perde.
 
 ## Usando o minimapa
 
