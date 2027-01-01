@@ -27,15 +27,15 @@ O dono **não precisa** do InstalarMinimapa: o AtualizarRealms também instala a
 2. Abra o **AtualizarRealms.exe** e deixe a janela aberta.
 3. No Minecraft, abra as configurações do Realms, vá em **Cópias do mundo** e clique em **Baixar último**. Não abra esse mundo.
 4. Espere a janela do programa mostrar **Pronto! Pode enviar ao Realms**. Antes disso, não envie.
-5. De volta ao Realms, clique em **Carregar mundo** e escolha o mundo que o programa mostrou. Se houver nomes parecidos, confira a data e a hora.
+5. De volta ao Realms, clique em **Carregar mundo** e escolha o que se chama **ATUALIZADO**, com a data e a hora do download. Só existe um com esse nome: os anteriores viram **ANTIGO**.
 6. Quando o envio terminar, **feche o Minecraft** e espere o programa mostrar **Suas texturas estão em dia**.
 7. Abra o Minecraft, entre no Realms e avise seus amigos para atualizarem as texturas.
 
-![Janela do atualizador com a mensagem "Pronto! Pode enviar ao Realms" e o nome do mundo](imagens/atualizador.png)
+![Janela do atualizador com a mensagem "Pronto! Pode enviar ao Realms" e o nome do mundo a escolher](imagens/atualizador.png)
 
 **O mapa continua igual ao de antes?** O mundo enviado provavelmente não passou pelo programa. Refaça desde o passo 1.
 
-O programa troca só os datapacks deste projeto que o mundo já tem e guarda os anteriores em `.minecraft/atualizador-realms-copias`. Se esquecer de abri-lo antes de baixar, abra em até 30 minutos: ele instala do mesmo jeito. **É a primeira vez, e o mundo ainda não tem os datapacks?** Comece por [Primeira instalação](#primeira-instalação).
+O programa troca só os datapacks deste projeto que o mundo já tem, muda o nome do mundo baixado e guarda os datapacks anteriores em `.minecraft/atualizador-realms-copias`. Se esquecer de abri-lo antes de baixar, abra em até 30 minutos: ele instala do mesmo jeito. **É a primeira vez, e o mundo ainda não tem os datapacks?** Comece por [Primeira instalação](#primeira-instalação).
 
 ### Sou amigo e só vou jogar
 

@@ -140,6 +140,77 @@ public static class Mundos
         finally { Limpar(t); }
     }
 
+    // ---- nome do mundo, para reconhecer na tela de envio do Realms. Fica no level.dat (NBT com gzip)
+    const string Novo = "ATUALIZADO ", Velho = "ANTIGO ";
+
+    static byte[] LerNivel(string arq, out int pos, out int tam)
+    {
+        byte[] b;
+        using (MemoryStream m = new MemoryStream())
+        {
+            using (GZipStream g = new GZipStream(new MemoryStream(File.ReadAllBytes(arq)), CompressionMode.Decompress)) g.CopyTo(m);
+            b = m.ToArray();
+        }
+        // Texto (8), nome de 9 letras, "LevelName"; depois vem o tamanho em 2 bytes e o valor
+        byte[] k = System.Text.Encoding.ASCII.GetBytes("\u0008\u0000\u0009LevelName");
+        pos = -1; tam = 0;
+        for (int i = 0; i + k.Length + 2 <= b.Length; i++)
+        {
+            int j = 0;
+            while (j < k.Length && b[i + j] == k[j]) j++;
+            if (j < k.Length) continue;
+            if (pos >= 0) throw new InvalidDataException("LevelName repetido");
+            pos = i + k.Length; tam = b[pos] * 256 + b[pos + 1];
+        }
+        if (pos < 0 || pos + 2 + tam > b.Length) throw new InvalidDataException("LevelName ausente");
+        return b;
+    }
+
+    static string NomeDoNivel(string mundo)
+    {
+        int pos, tam;
+        byte[] b = LerNivel(Path.Combine(mundo, "level.dat"), out pos, out tam);
+        return System.Text.Encoding.UTF8.GetString(b, pos + 2, tam);
+    }
+
+    static void DarNome(string mundo, string nome) // so letras sem acento
+    {
+        string arq = Path.Combine(mundo, "level.dat"), novo = arq + ".novo";
+        int pos, tam;
+        byte[] b = LerNivel(arq, out pos, out tam), n = System.Text.Encoding.ASCII.GetBytes(nome);
+        try
+        {
+            using (GZipStream g = new GZipStream(File.Create(novo), CompressionMode.Compress))
+            {
+                g.Write(b, 0, pos);
+                g.WriteByte((byte)(n.Length / 256)); g.WriteByte((byte)(n.Length % 256));
+                g.Write(n, 0, n.Length);
+                g.Write(b, pos + 2 + tam, b.Length - pos - 2 - tam);
+            }
+            int p2, t2;
+            if (LerNivel(novo, out p2, out t2).Length != b.Length - tam + n.Length || t2 != n.Length) throw new InvalidDataException("level.dat");
+            File.Replace(novo, arq, null);
+        }
+        finally { try { File.Delete(novo); } catch (Exception) { } }
+    }
+
+    // O mundo pronto vira "ATUALIZADO dia-mes hora"; o que tinha esse nome antes vira "ANTIGO ..."
+    public static string Marcar(string pasta, string mundo)
+    {
+        string nome = Novo + Directory.GetCreationTime(mundo).ToString("dd-MM HH'h'mm");
+        try { if (NomeDoNivel(mundo) != nome) { if (EmUso(mundo)) return null; DarNome(mundo, nome); } }
+        catch (Exception) { return null; } // sem o nome novo o mundo continua valendo
+        foreach (string m in Todos(pasta))
+            try
+            {
+                if (m == mundo || EmUso(m)) continue;
+                string n = NomeDoNivel(m);
+                if (n.StartsWith(Novo)) DarNome(m, Velho + n.Substring(Novo.Length));
+            }
+            catch (Exception) { }
+        return nome;
+    }
+
     static void Trocar(string de, string para)
     {
         string h = Hash(de), novo = para + ".novo";
@@ -319,10 +390,11 @@ public class JanelaRealms : Form
     {
         Botao(false);
         Dizer("Instalando a vers\u00e3o nova...", Nome(m), Color.Black);
-        int n = Mundos.Atualizar(p, m, false);
+        Mundos.Atualizar(p, m, false);
         conhecidos.Add(Mundos.Chave(m));
         recente = m;
-        Dizer("Pronto! Pode enviar ao Realms", (n == 0 ? "Este mundo j\u00e1 estava com a vers\u00e3o nova: " : "Envie este mundo: ") + Nome(m), Verde);
+        string nome = Mundos.Marcar(p, m);
+        Dizer("Pronto! Pode enviar ao Realms", nome == null ? "Envie este mundo: " + Nome(m) : "No Realms, clique em Carregar mundo e escolha:\n" + nome, Verde);
         Na(delegate { SystemSounds.Asterisk.Play(); aviso.ShowBalloonTip(8000, "Pronto!", "O mundo est\u00e1 atualizado. Pode enviar ao Realms.", ToolTipIcon.Info); });
         try { texturasVelhas = !Mundos.TexturasEmDia(p); } catch (Aviso) { }
     }
