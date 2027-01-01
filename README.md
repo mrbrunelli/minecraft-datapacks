@@ -28,13 +28,24 @@ O objetivo do projeto é ter esses recursos em um **Minecraft Realms**, que não
 
 ## Vou só entrar no mundo de alguém
 
-Você precisa apenas das texturas do minimapa:
+Você precisa apenas das texturas do minimapa. Árvore e ping não usam textura nenhuma.
+
+### Jeito fácil (Windows)
+
+1. Baixe [InstalarMinimapa.exe](https://github.com/mrbrunelli/minecraft-datapacks/raw/main/dist/InstalarMinimapa.exe).
+2. Feche o Minecraft, abra o programa e clique em **Instalar**.
+
+Ele baixa as texturas mais recentes, coloca na pasta certa e ativa no jogo. Para atualizar, é só abrir e clicar de novo. Não precisa de administrador.
+
+O programa não tem assinatura digital paga, então o Windows pode mostrar "O Windows protegeu o computador". Se você baixou daqui e quer continuar, clique em **Mais informações > Executar assim mesmo**. Se preferir não usar, siga o jeito manual. O código está em [instalador/Instalador.cs](instalador/Instalador.cs).
+
+Usa CurseForge, Prism ou outro launcher? Clique em **Outra pasta...** e escolha a pasta da sua instância, a que tem `resourcepacks` ou `saves` dentro.
+
+### Jeito manual
 
 1. Baixe [minimapa-texturas.zip](https://github.com/mrbrunelli/minecraft-datapacks/raw/main/dist/minimapa-texturas.zip).
 2. Feche o Minecraft e coloque o zip, **sem extrair**, em `%appdata%\.minecraft\resourcepacks`. Se já houver um com o mesmo nome, substitua.
 3. No jogo, ative em **Opções > Pacotes de Recursos**.
-
-Quando o minimapa for atualizado, baixe de novo pelo mesmo link.
 
 ## Vou instalar no meu mundo
 
@@ -73,5 +84,6 @@ Se o mapa aparecer fora do lugar, abra **Posição e tamanho...** no menu e esco
 
 - `minimapa/gerar.py` gera cores, fontes, texturas e parte das funções. Precisa de Python com Pillow e do Minecraft 26.4.1 instalado. Não edite à mão o que ele gera.
 - `empacotar.py` monta os zips em `dist/`.
+- `instalador/compilar.ps1` gera o `InstalarMinimapa.exe` com o compilador que já vem no Windows.
 
 Projeto de fãs, sem ligação com a Mojang ou a Microsoft.
